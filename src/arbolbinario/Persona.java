@@ -1,3 +1,4 @@
+package arbolbinario;
 public class Persona {
     String nombre;
     Persona hijoIzquierdo; // primer hijo

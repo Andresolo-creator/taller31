@@ -1,3 +1,4 @@
+package arbolbinario;
 public class ReunionFamiliar {
     public static void main(String[] args) {
         // Creamos el árbol genealógico con el abuelo como raíz

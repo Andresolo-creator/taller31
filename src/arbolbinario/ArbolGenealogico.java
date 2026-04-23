@@ -1,3 +1,4 @@
+package arbolbinario;
 public class ArbolGenealogico {
     Persona raiz;
 
